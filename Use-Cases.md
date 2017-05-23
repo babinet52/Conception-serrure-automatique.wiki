@@ -11,3 +11,7 @@
 [[Verrouiller la porte]] - Toutes les personnes peuvent verrouiller la porte d'entrée sans conditions
 
 [[Gérer les autorisations]] - Les administrateurs peuvent gérer les autorisations de manière individuelle
+
+[[Gérer les horaires de bureau]] -
+
+[[XXX]] -
